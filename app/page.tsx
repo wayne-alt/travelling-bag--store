@@ -12,11 +12,14 @@ import {
   Twitter,
   Menu,
   X,
+  Sun,
+  Moon,
 } from "lucide-react";
 
 export default function WayneTechBagsStore() {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
   const [isScrolled, setIsScrolled] = useState(false);
+  const [isDarkMode, setIsDarkMode] = useState(false);
   const [selectedVariants, setSelectedVariants] = useState<{ [key: number]: number }>({});
   const [selectedSizes, setSelectedSizes] = useState<{ [key: number]: number }>({});
 // state
@@ -37,6 +40,25 @@ useEffect(() => {
 
   return () => clearInterval(interval);
 }, []);
+// Load and apply saved theme
+useEffect(() => {
+  const savedTheme = localStorage.getItem("theme");
+  const darkMode = savedTheme === "dark";
+
+  setIsDarkMode(darkMode);
+  document.documentElement.classList.toggle("dark", darkMode);
+}, []);
+
+// Toggle between light and dark mode
+const toggleDarkMode = () => {
+  const newDarkMode = !isDarkMode;
+
+  setIsDarkMode(newDarkMode);
+
+  document.documentElement.classList.toggle("dark", newDarkMode);
+
+  localStorage.setItem("theme", newDarkMode ? "dark" : "light");
+};
 
 
 const products = [
@@ -360,10 +382,21 @@ const products = [
               </a>
               <a href="#contact" className="text-foreground hover:text-accent transition-colors">
                 Contact
-              </a>
+              </a><Button
+  variant="ghost"
+  size="sm"
+  onClick={toggleDarkMode}
+  aria-label="Toggle dark mode"
+>
+  {isDarkMode ? (
+    <Sun className="h-5 w-5" />
+  ) : (
+    <Moon className="h-5 w-5" />
+  )}
+</Button>
             </div>
             {/* Mobile menu button */}
-            <div className="md:hidden">
+            <div className="md:hidden flex items-center gap-2">
               <Button
                 variant="ghost"
                 size="sm"
@@ -371,7 +404,18 @@ const products = [
                 className="text-foreground"
               >
                 {isMenuOpen ? <X className="h-6 w-6" /> : <Menu className="h-6 w-6" />}
-              </Button>
+              </Button><Button
+  variant="ghost"
+  size="sm"
+  onClick={toggleDarkMode}
+  aria-label="Toggle dark mode"
+>
+  {isDarkMode ? (
+    <Sun className="h-5 w-5" />
+  ) : (
+    <Moon className="h-5 w-5" />
+  )}
+</Button>
             </div>
           </div>
         </div>
