@@ -43,7 +43,7 @@ const products = [
   {
     id: 1,
     name: "Travelling Bag",
-    price: "3800 KSH",
+    price: "3600 KSH",
     image: "/b8.jpg",
     rating: 5,
     variants: [
@@ -54,7 +54,7 @@ const products = [
   {
     id: 2,
     name: "Backpack",
-    price: "3000 KSH",
+    price: "1900 KSH",
     image: "/WhatsApp%20Image%202025-08-05%20at%2002.30.56_a2fecae9.jpg",
     rating: 5,
     variants: [
@@ -65,7 +65,7 @@ const products = [
   {
     id: 3,
     name: "Crossbody Messenger",
-    price: "2700 KSH",
+    price: "2000 KSH",
     image: "/test1.jpg",
     rating: 4,
     variants: [
@@ -76,7 +76,7 @@ const products = [
   {
     id: 4,
     name: " Backpack",
-    price: "2200 KSH",
+    price: "1900 KSH",
     image: "/b7.jpg",
     rating: 5,
     variants: [
@@ -87,7 +87,7 @@ const products = [
   {
     id: 5,
     name: "Backpack",
-    price: "2200 KSH",
+    price: "1900 KSH",
     image: "/b9.jpg",
     rating: 5,
     variants: [
@@ -98,7 +98,7 @@ const products = [
   {
     id: 6,
     name: "Backpack",
-    price: "3500 KSH",
+    price: "1900KSH",
     image: "/b10.jpg",
     rating: 5,
     variants: [
@@ -109,7 +109,7 @@ const products = [
   {
     id: 7,
     name: "Hidaya Backpack",
-    price: "2800 KSH",
+    price: "1700 KSH",
     image: "/medium_resized_1.jpg",
     rating: 5,
     variants: [
@@ -120,7 +120,7 @@ const products = [
   {
     id: 8,
     name: "Elsa Backpack",
-    price: "2800 KSH",
+    price: "2000 KSH",
     image: "/medium_resized_2.jpg",
     rating: 5,
     variants: [
@@ -131,7 +131,7 @@ const products = [
   {
     id: 9,
     name: "Ella Rose Backpack",
-    price: "2800 KSH",
+    price: "2000 KSH",
     image: "/medium_resized_3.jpg",
     rating: 4,
     variants: [
@@ -143,16 +143,16 @@ const products = [
 
 
   // 🔽 New Products (just update name + image + price if needed)
-  { id: 10, name: "Pink backpack", price: "2999 KSH", image: "Pink backpack.jpg", rating: 5 },
-  { id: 11, name: "Hala madrid backpack", price: "2999 KSH", image: "Hala madrid backpack.jpg", rating: 5 },
-  { id: 12, name: "Bella backpack", price: "2999 KSH", image: "Bella backpack.jpg", rating: 4 },
-  { id: 13, name: "Backpack", price: "2999 KSH", image: "Back pack.jpg", rating: 5 },
-  { id: 14, name: "Laptop Backpack", price: "2800 KSH", image: "Laptop backpack.jpg", rating: 4 },
-  { id: 15, name: "Barmie Backpack", price: "2500 KSH", image: "B1.jpg", rating: 4 },
+  { id: 10, name: "Pink backpack", price: "2000 KSH", image: "Pink backpack.jpg", rating: 5 },
+  { id: 11, name: "Hala madrid backpack", price: "1999 KSH", image: "Hala madrid backpack.jpg", rating: 5 },
+  { id: 12, name: "Bella backpack", price: "2000 KSH", image: "Bella backpack.jpg", rating: 4 },
+  { id: 13, name: "Backpack", price: "1999 KSH", image: "Back pack.jpg", rating: 5 },
+  { id: 14, name: "Laptop Backpack", price: "2000 KSH", image: "Laptop backpack.jpg", rating: 4 },
+  { id: 15, name: "Barmie Backpack", price: "2000 KSH", image: "B1.jpg", rating: 4 },
   { id: 16, name: "Waist bag", price: "1000 KSH", image: "B2.jpg", rating: 4 },
   { id: 17, name: "sling bag", price: "1200 KSH", image: "B3.jpg", rating: 4 },
   { id: 18, name: "Sandstorm kenya pull up leather", price: "1800 KSH", image: "B4.jpg", rating: 4 },
-  { id: 19, name: " Backpack", price: "2800 KSH", image: "b5.jpg", rating: 4 },
+  { id: 19, name: " Backpack", price: "2000 KSH", image: "b5.jpg", rating: 4 },
   { id: 20, name: "Lunch bag", price: "1500 KSH", image: "b6.jpg", rating: 4 },
 ];
 
