@@ -83,8 +83,8 @@ const products = [
   {
     id: 4,
     name: " Backpack",
-    price: "1900 KSH",
-    image: "/b7.jpg",
+    price: "3600 KSH",
+    image: "/n1.jpg",
     rating: 5,
     variants: [
       { color: "Black", image: "/luxury-black-leather-backpack-designer-bag.jpg", description: "Elegant luxury design" },
