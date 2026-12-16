@@ -63,6 +63,13 @@ const products = [
     ],
   },
   {
+  id: 21,
+  name: "African Print Weekender Bag",
+  price: "2200 KSH",
+  image: "/african-print-weekender.jpg",
+  rating: 5
+},
+  {
     id: 3,
     name: "Crossbody Messenger",
     price: "2000 KSH",
@@ -154,13 +161,7 @@ const products = [
   { id: 18, name: "Sandstorm kenya pull up leather", price: "1800 KSH", image: "B4.jpg", rating: 4 },
   { id: 19, name: " Backpack", price: "2000 KSH", image: "b5.jpg", rating: 4 },
   { id: 20, name: "Lunch bag", price: "1500 KSH", image: "b6.jpg", rating: 4 },
-  {
-  id: 21,
-  name: "African Print Weekender Bag",
-  price: "2200 KSH",
-  image: "/african-print-weekender.jpg",
-  rating: 5
-},
+  
 ];
 
 
